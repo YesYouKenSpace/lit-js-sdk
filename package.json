@@ -30,7 +30,7 @@
   ],
   "license": "MIT",
   "devDependencies": {
-    "esbuild": "^0.14.25",
+    "esbuild": "^0.25.0",
     "esbuild-node-builtins": "^0.1.0",
     "genversion": "^3.0.1",
     "microbundle": "^0.13.0",
